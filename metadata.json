@@ -1,0 +1,19 @@
+{
+  "features": [
+    "step",
+    "type",
+    "amount",
+    "nameOrig",
+    "oldbalanceOrg",
+    "newbalanceOrig",
+    "nameDest",
+    "oldbalanceDest",
+    "newbalanceDest"
+  ],
+  "best_threshold": 0.4728453755378723,
+  "model_name": "XgBoost",
+  "roc_auc": 0.9997456406232471,
+  "pr_auc": 0.9641260914911245,
+  "fraud_recall": 0.9555690809494827,
+  "false_alarm_rate": 0.00042096781681369064
+}
