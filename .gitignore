@@ -11,6 +11,11 @@ ENV/
 # Jupyter
 .ipynb_checkpoints/
 
+# Dataset
+data/
+*.csv
+*.xlsx
+
 # Streamlit local config
 .streamlit/
 
